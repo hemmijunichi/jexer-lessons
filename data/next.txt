@@ -36,15 +36,15 @@
 日|11:05|11:50|C|BODY COMBAT|赤羽|スタジオA|小山田 恵子|w|
 日|12:10|12:55|A|BODY ATTACK|赤羽|スタジオA|角田 優美|w|
 日|16:55|17:40|U|UBOUND|赤羽|スタジオA|本間 幹崇|w|
-月|20:35|21:20|C|BODYCOMBAT|大宮|スタジオA|小野花音|wn|
+月|20:35|21:20|C|BODYCOMBAT|大宮|スタジオA|小野花音|w|
 火|08:55|09:40|A|BODYATTACK|大宮|スタジオA|YUI|w|
 火|12:10|12:55|C|BODYCOMBAT|大宮|スタジオA|岩泉志穂|w|
 火|20:40|21:25|A|BODYATTACK|大宮|スタジオA|山本綾音|w|
 水|10:50|11:35|C|BODYCOMBAT|大宮|スタジオA|清水春希|w|
-水|20:15|21:00|C|BODYCOMBAT|大宮|スタジオA|長谷川未空|wn|
+水|20:15|21:00|C|BODYCOMBAT|大宮|スタジオA|長谷川未空|w|
 木|08:50|09:35|C|BODYCOMBAT|大宮|スタジオA|YUI|w|
 木|20:05|20:50|U|UBOUND|大宮|スタジオA|長谷川未空|w|
-木|21:10|21:55|C|BODYCOMBAT|大宮|スタジオA|手塚悠斗|wn|
+木|21:10|21:55|C|BODYCOMBAT|大宮|スタジオA|手塚悠斗|w|
 土|11:00|11:45|C|BODYCOMBAT|大宮|アリーナ①・アリーナ②|清水春希|w|
 土|13:10|13:55|U|UBOUND|大宮|スタジオA|清水春希|w|
 土|16:25|17:10|A|BODYATTACK|大宮|スタジオA|関根隆介|w|
@@ -52,24 +52,24 @@
 日|16:55|17:40|C|BODYCOMBAT|大宮|スタジオA|白石周史|w|
 月|20:25|20:55|U|UBOUND30（初心者向け）|戸田公園|スタジオA|MAAO|wb|初心者向け
 月|21:20|22:05|C|BODY COMBAT45|戸田公園|スタジオA|MAAO|w|
-火|14:55|15:40|C|BODY COMBAT45|戸田公園|スタジオA|TSUJI|wn|
+火|14:55|15:40|C|BODY COMBAT45|戸田公園|スタジオA|MAAO|wn|
 火|21:15|22:00|C|BODY COMBAT45|戸田公園|スタジオA|一輝|w|
 水|12:05|12:35|U|UBOUND30（初心者向け）|戸田公園|スタジオA|櫛田 秀康|wb|初心者向け
 水|14:00|14:45|C|BODY COMBAT45|戸田公園|スタジオA|水野 勇人|w|
 水|21:20|22:05|A|BODY ATTACK45 (暗闇)|戸田公園|スタジオA|永川 楓香|wd|
-金|14:55|15:40|U|UBOUND45|戸田公園|スタジオA|MAAO|wn|
-金|21:05|21:50|C|BODY COMBAT45|戸田公園|スタジオA|TSUJI|w|
-土|16:50|17:35|U|UBOUND45|戸田公園|スタジオA|永川 楓香|w|
-土|18:00|18:45|C|BODY COMBAT45|戸田公園|スタジオA|茂木 隆将|wn|
-日|13:50|14:35|U|UBOUND45|戸田公園|スタジオA|永川 楓香|wn|
-日|16:10|16:55|C|BODY COMBAT45|戸田公園|スタジオA|TSUJI|w|
+金|14:55|15:40|U|UBOUND45|戸田公園|スタジオA|MAAO|w|
+金|21:05|21:50|C|BODY COMBAT45|戸田公園|スタジオA|渡辺 光|wn|
+土|16:50|17:35|U|UBOUND45|戸田公園|スタジオA|櫛田 秀康|wn|
+土|18:00|18:45|C|BODY COMBAT45|戸田公園|スタジオA|茂木 隆将|w|
+日|13:50|14:35|U|UBOUND45|戸田公園|スタジオA|永川 楓香|w|
+日|16:10|16:55|C|BODY COMBAT45|戸田公園|スタジオA|代行掲示をご確認ください|wn|
 月|19:15|20:00|A|BODY ATTACK|上野|Studio CORE|ゆゆ|w|定員60名
 火|07:30|08:00|C|BODY COMBAT|上野|Sutudio TRUSS|VR|xv|定員24名
 火|15:10|15:55|C|BODY COMBAT|上野|Studio CORE|白石周史|w|定員60名
-火|18:10|18:55|C|BODY COMBAT|上野|Studio CORE|志乃|w|定員60名
-火|19:10|19:40|U|UBOUND|上野|Studio CORE|加賀見律紗|wb|定員42名
-水|19:10|20:10|C|BODY COMBAT|上野|Sutudio TRUSS|いっちー。|wy|定員15名
-水|20:25|21:10|U|UBOUND|上野|Studio CORE|DAICHI|w|定員42名
+火|18:10|18:55|C|BODY COMBAT|上野|Studio CORE|志乃|x|定員60名
+火|19:10|19:40|U|UBOUND|上野|Studio CORE|加賀見律紗|xb|定員42名
+水|19:10|20:10|C|BODY COMBAT|上野|Sutudio TRUSS|いっちー。|xyn|定員18名
+水|20:25|21:10|U|UBOUND|上野|Studio CORE|DAICHI|x|定員42名
 木|07:15|08:00|C|BODY COMBAT|上野|Sutudio TRUSS|VR|xv|定員24名
 木|21:20|22:05|C|BODY COMBAT|上野|Studio CORE|DAICHI|w|定員60名
 土|08:20|08:50|C|BODY COMBAT|上野|Studio CORE|VR|xvb|定員42名
@@ -78,7 +78,7 @@
 土|19:00|19:45|C|BODY COMBAT|上野|Studio CORE|家城和大|w|定員60名
 土|20:05|20:50|U|UBOUND|上野|Studio CORE|加賀見律紗|w|定員42名
 日|08:20|08:50|C|BODY COMBAT|上野|Studio CORE|VR|xv|定員60名
-日|12:20|12:50|U|UBOUND|上野|Studio CORE|DAICHI|xb|定員42名
+日|12:20|12:50|U|UBOUND|上野|Studio CORE|DAICHI|wb|定員42名
 日|15:35|16:20|C|BODY COMBAT|上野|Studio CORE|ゆゆ|w|定員60名
 月|11:05|11:50|C|BODYCOMBAT|池袋|スタジオ|Taichi|w|
 月|19:45|20:30|C|BODYCOMBAT【暗闇】|池袋|スタジオ|SOTA|wd|
@@ -101,9 +101,9 @@
 木|15:05|15:50|C|BODYCOMBAT|東神奈川|スタジオA|沖松 佑樹|w|
 木|20:15|21:00|C|BODYCOMBAT|東神奈川|スタジオB|稲村未彩紀|w|
 木|21:15|21:45|A|BODYATTACK|東神奈川|スタジオA|横地|wb|
-土|18:35|19:20|C|BODYCOMBAT|東神奈川|スタジオA|安間 ゆりか|w|
+土|18:35|19:20|C|BODYCOMBAT|東神奈川|スタジオA|安間ゆりか|w|
 日|13:35|14:20|C|BODYCOMBAT|東神奈川|スタジオA|NONOKA|w|
-日|14:35|15:20|A|BODYATTACK|東神奈川|スタジオA|横地|w|
+日|14:35|15:20|A|BODYATTACK|東神奈川|スタジオA|スタッフ|wn|
 日|18:40|19:25|U|【暗闇】UBOUND|東神奈川|スタジオA|NONOKA|wd|
 月|20:55|21:40|U|UBOUND|亀戸|スタジオA|山上 奨|w|
 火|13:30|14:15|C|BODYCOMBAT|亀戸|スタジオA|MASA|w|
@@ -133,7 +133,7 @@
 木|20:00|20:45|A|BODY ATTACK|新宿|アクティブスタジオ|富樫|w|
 木|21:05|21:50|C|BODY COMBAT|新宿|アクティブスタジオ|富樫|w|
 土|10:15|11:00|C|BODY COMBAT|新宿|アクティブスタジオ|SHUNSUKE|w|
-土|13:35|14:20|C|BODY COMBAT|新宿|アクティブスタジオ|スタッフ|wn|
+土|13:35|14:20|C|BODY COMBAT|新宿|アクティブスタジオ|Hiroto|wn|
 土|15:45|16:30|A|BODY ATTACK45|新宿|アクティブスタジオ|齋藤 香帆|w|
 土|16:50|17:35|C|BODY COMBAT|新宿|アクティブスタジオ|山岸|w|
 日|10:20|11:05|A|BODY ATTACK|新宿|アクティブスタジオ|原田 悠茉|w|
@@ -146,7 +146,7 @@
 水|12:50|13:35|A|BODYATTACK45|大塚|Studio Natural|猪股愛美|w|
 水|17:50|18:20|C|BODYCOMBAT30|大塚|Studio Natural|SARI|w|
 水|18:40|19:25|A|BODYATTACK45|大塚|Studio Natural|SARI|w|
-水|19:50|20:35|U|UBOUND45|大塚|Studio Natural|jyunpei|wn|
+水|19:50|20:35|U|UBOUND45|大塚|Studio Natural|kaho|wn|
 水|21:00|21:45|C|BODYCOMBAT45|大塚|Studio Natural|あかり|w|
 金|07:25|08:10|C|BODYCOMBAT45|大塚|Studio Natural|山崎舞子|w|
 金|12:25|13:10|U|UBOUND45|大塚|Studio Natural|駒谷亜美|w|
@@ -165,7 +165,7 @@
 木|19:00|19:45|A|BODYATTACK|新川崎|Studio Natural|阿部里菜|w|
 木|21:10|21:55|C|BODYCOMBAT|新川崎|Studio Natural|CHIHARU|w|
 金|08:55|09:40|C|BODYCOMBAT|新川崎|Studio Natural|CHIHARU|w|
-金|14:20|15:05|U|UBOUND|新川崎|Studio Natural|NAOKI|w|
+金|13:15|14:00|U|UBOUND|新川崎|Studio Natural|NAOKI|wn|
 土|09:15|10:00|C|BODYCOMBAT|新川崎|Studio Natural|CHIHARU|w|
 土|19:00|19:45|C|BODYCOMBAT|新川崎|Studio Natural|MIKAMI|w|
 日|11:35|12:20|U|UBOUND|新川崎|Studio Natural|NAOKI|w|
@@ -217,7 +217,7 @@
 日|14:15|15:00|C|BODY COMBAT|横浜|STANDARD STUDIO|Halchael|w|
 日|15:20|16:05|C|〈スタートクラス〉BODY COMBAT30＋テック15|横浜|STANDARD STUDIO|Halchael|wb|スタートクラス
 月|13:45|14:30|U|UBOUND45|板橋|Aスタジオ|Mii|w|
-月|19:00|19:45|C|BODYCOMBAT45|板橋|Aスタジオ|中村そら|wn|
+月|19:00|19:45|C|BODYCOMBAT45|板橋|Aスタジオ|中村そら|w|
 月|20:05|20:50|U|UBOUND45|板橋|Aスタジオ|REINA|w|
 火|11:20|12:05|U|UBOUND45|板橋|Aスタジオ|MISAKI|wb|
 火|18:50|19:35|A|BODYATTACK45|板橋|Aスタジオ|山上奨|w|
