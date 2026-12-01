@@ -13,7 +13,7 @@
 木|11:35|12:20|U|UBOUND|大井町|スタジオB|REO|wb|定員25
 木|20:30|21:15|U|UBOUND|大井町|スタジオB|RIKUTO|w|定員25
 金|13:40|14:25|U|UBOUND|大井町|スタジオB|HINAKO|wb|定員25
-金|20:50|21:35|C|BODYCOMBAT|大井町|スタジオA|高橋雅俊|w|定員45
+金|20:50|21:35|C|BODYCOMBAT|大井町|スタジオA|髙橋雅俊|w|定員45
 土|15:00|15:45|C|BODY COMBAT|大井町|スタジオA|FUMI|w|定員45
 土|18:25|19:10|C|BODY COMBAT|大井町|スタジオA|REO|w|定員45名
 日|09:05|09:50|C|BODY COMBAT|大井町|スタジオA|志乃|w|定員45
@@ -66,10 +66,10 @@
 月|19:15|20:00|A|BODY ATTACK|上野|Studio CORE|ゆゆ|w|定員60名
 火|07:30|08:00|C|BODY COMBAT|上野|Sutudio TRUSS|VR|xv|定員24名
 火|15:10|15:55|C|BODY COMBAT|上野|Studio CORE|白石周史|w|定員60名
-火|18:10|18:55|C|BODY COMBAT|上野|Studio CORE|志乃|x|定員60名
-火|19:10|19:40|U|UBOUND|上野|Studio CORE|加賀見律紗|xb|定員42名
-水|19:10|20:10|C|BODY COMBAT|上野|Sutudio TRUSS|いっちー。|xyn|定員18名
-水|20:25|21:10|U|UBOUND|上野|Studio CORE|DAICHI|x|定員42名
+火|18:10|18:55|C|BODY COMBAT|上野|Studio CORE|志乃|w|定員60名
+火|19:10|19:40|U|UBOUND|上野|Studio CORE|加賀見律紗|wb|定員42名
+水|19:10|20:10|C|BODY COMBAT|上野|Sutudio TRUSS|いっちー。|wy|定員18名
+水|20:25|21:10|U|UBOUND|上野|Studio CORE|DAICHI|w|定員42名
 木|07:15|08:00|C|BODY COMBAT|上野|Sutudio TRUSS|VR|xv|定員24名
 木|21:20|22:05|C|BODY COMBAT|上野|Studio CORE|DAICHI|w|定員60名
 土|08:20|08:50|C|BODY COMBAT|上野|Studio CORE|VR|xvb|定員42名
@@ -103,22 +103,22 @@
 木|21:15|21:45|A|BODYATTACK|東神奈川|スタジオA|横地|wb|
 土|18:35|19:20|C|BODYCOMBAT|東神奈川|スタジオA|安間ゆりか|w|
 日|13:35|14:20|C|BODYCOMBAT|東神奈川|スタジオA|NONOKA|w|
-日|14:35|15:20|A|BODYATTACK|東神奈川|スタジオA|スタッフ|wn|
+日|14:35|15:20|A|BODYATTACK|東神奈川|スタジオA|NONOKA|wn|
 日|18:40|19:25|U|【暗闇】UBOUND|東神奈川|スタジオA|NONOKA|wd|
-月|20:55|21:40|U|UBOUND|亀戸|スタジオA|山上 奨|w|
+月|20:55|21:40|U|UBOUND|亀戸|スタジオA|山上奨|w|
 火|13:30|14:15|C|BODYCOMBAT|亀戸|スタジオA|MASA|w|
-火|19:40|20:25|A|BODYATTACK|亀戸|スタジオA|西尾 真夕|w|
-火|20:45|21:30|C|BODYCOMBAT|亀戸|スタジオA|西尾 真夕|w|
-水|14:50|15:35|U|UBOUND|亀戸|スタジオA|大久保 敬史|w|
+火|19:40|20:25|A|BODYATTACK|亀戸|スタジオA|西尾真夕|w|
+火|20:45|21:30|C|BODYCOMBAT|亀戸|スタジオA|西尾真夕|w|
+水|14:50|15:35|U|UBOUND|亀戸|スタジオA|大久保敬史|w|
 木|14:35|15:20|C|BODYCOMBAT|亀戸|スタジオA|羽柴|wb|
-木|18:40|19:10|A|BODYATTACK|亀戸|スタジオA|大久保 敬史|w|
-木|19:30|20:15|C|BODYCOMBAT|亀戸|スタジオA|大久保 敬史|w|
+木|18:40|19:10|A|BODYATTACK|亀戸|スタジオA|大久保敬史|w|
+木|19:30|20:15|C|BODYCOMBAT|亀戸|スタジオA|大久保敬史|w|
 土|09:20|10:05|C|BODYCOMBAT|亀戸|スタジオA|石田智裕|w|
-土|13:25|14:10|A|BODYATTACK|亀戸|スタジオA|山上 奨|w|
-土|14:30|15:15|U|UBOUND|亀戸|スタジオA|西尾 真夕|w|
+土|13:30|14:15|A|BODYATTACK|亀戸|スタジオA|山上 奨|wn|
+土|14:35|15:20|U|UBOUND|亀戸|スタジオA|西尾 真夕|wn|
 土|16:45|17:30|C|BODYCOMBAT|亀戸|スタジオA|松下詠一|w|
-日|11:45|12:30|A|BODYATTACK|亀戸|スタジオA|西尾 真夕|w|
-日|12:50|13:35|C|BODYCOMBAT|亀戸|スタジオA|西尾 真夕|w|
+日|11:45|12:30|A|BODYATTACK|亀戸|スタジオA|西尾真夕|w|
+日|12:50|13:35|C|BODYCOMBAT|亀戸|スタジオA|西尾真夕|w|
 月|12:00|12:45|C|BODYCOMBAT|新宿|アクティブスタジオ|SHUNSUKE|w|
 月|19:15|20:00|C|BODY COMBAT|新宿|アクティブスタジオ|FUMI|w|
 月|20:20|21:05|A|BODY ATTACK45|新宿|アクティブスタジオ|阿波嵜 煕子|w|
